@@ -18,8 +18,8 @@
 
 ## 关于我 · About
 
-- 正在深入学习 **大模型（LLM）**，学习笔记整理在 [AI-Notes](https://github.com/1228chl/AI-Notes)
-- 学习与技术点滴记录在 [寻踪的小破站](https://1228chl.github.io)
+- 正在深入学习 **大模型（LLM）**，学习笔记整理在 [AI-Notes](https://github.com/haolei-cao/AI-Notes)
+- 学习与技术点滴记录在 [寻踪的小破站](https://haolei-cao.github.io)
 
 > 最近在折腾 **AI Agent** 与 **大模型应用**，以及让记笔记更顺手的 Obsidian 插件。
 
@@ -28,12 +28,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><a href="https://github.com/1228chl/Local-Image-Manager-Obsidian"><b>Local Image Manager</b></a></p>
+      <p><a href="https://github.com/haolei-cao/Local-Image-Manager-Obsidian"><b>Local Image Manager</b></a></p>
       <p>Obsidian 插件：粘贴或拖拽图片自动保存，按笔记路径存放，并按标题层级编号命名；纯本地、无网络依赖。</p>
       <p><sub>JavaScript · Obsidian 插件 · 自研</sub></p>
     </td>
     <td width="50%" valign="top">
-      <p><a href="https://github.com/1228chl/NotePix"><b>NotePix</b></a></p>
+      <p><a href="https://github.com/haolei-cao/NotePix"><b>NotePix</b></a></p>
       <p>Obsidian 图片上传插件（复刻维护）：自动把笔记图片上传到 GitHub 仓库并替换链接；图片删除功能已被上游合并进 v1.5.0。</p>
       <p><sub>JavaScript · Obsidian 插件 · 复刻维护</sub></p>
     </td>
@@ -50,8 +50,8 @@
 ## 联系我 · Connect
 
 <div align="center">
-  <a href="https://github.com/1228chl"><img src="https://img.shields.io/badge/GitHub-1228chl-24292f?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=57606a" alt="GitHub" /></a>
-  <a href="https://1228chl.github.io"><img src="https://img.shields.io/badge/Blog-1228chl.github.io-E2604A?style=flat-square&amp;logo=hexo&amp;logoColor=white&amp;labelColor=57606a" alt="Blog" /></a>
+  <a href="https://github.com/haolei-cao"><img src="https://img.shields.io/badge/GitHub-haolei-cao-24292f?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=57606a" alt="GitHub" /></a>
+  <a href="https://haolei-cao.github.io"><img src="https://img.shields.io/badge/Blog-haolei-cao.github.io-E2604A?style=flat-square&amp;logo=hexo&amp;logoColor=white&amp;labelColor=57606a" alt="Blog" /></a>
   <a href="mailto:haolei.cao@foxmail.com"><img src="https://img.shields.io/badge/Email-haolei.cao@foxmail.com-E2604A?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=57606a" alt="Email" /></a>
   &nbsp;&nbsp;<img src="qq_binary.svg" width="60" alt="" align="middle" />
   <!-- 彩蛋：每列从上到下是一个 4 位二进制数（从上到下权重为 8/4/2/1），10 列连起来就是一个 QQ 号，解出来欢迎来加我 :) -->
