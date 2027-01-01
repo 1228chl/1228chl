@@ -53,7 +53,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/snake-dark.svg" />
-    <img src=".github/assets/snake.svg" width="48%" alt="GitHub 贡献贪吃蛇" />
+    <img src=".github/assets/snake.svg" width="90%" alt="GitHub 贡献贪吃蛇" />
   </picture>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=1228chl&amp;style=flat-square&amp;label=Visitors&amp;color=E2604A" alt="Visitors" />
