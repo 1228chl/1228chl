@@ -40,24 +40,20 @@
   </tr>
 </table>
 
-## 联系我 · Connect
-
-<div align="center">
-  <a href="https://github.com/1228chl"><img src="https://img.shields.io/badge/GitHub-1228chl-24292f?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=57606a" alt="GitHub" /></a>
-  <a href="https://1228chl.github.io"><img src="https://img.shields.io/badge/Blog-1228chl.github.io-E2604A?style=flat-square&amp;logo=hexo&amp;logoColor=white&amp;labelColor=57606a" alt="Blog" /></a>
-  <a href="mailto:haolei.cao@foxmail.com"><img src="https://img.shields.io/badge/Email-haolei.cao@foxmail.com-E2604A?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=57606a" alt="Email" /></a>
-</div>
-
----
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/snake-dark.svg" />
     <img src=".github/assets/snake.svg" width="90%" alt="GitHub 贡献贪吃蛇" />
   </picture>
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=1228chl&amp;style=flat-square&amp;label=Visitors&amp;color=E2604A" alt="Visitors" />
-  <br/><br/>
-  <img src="qq_binary.svg" width="120" alt="" />
+  <img src="https://komarev.com/ghpvc/?username=1228chl&amp;style=flat-square&amp;label=Visitors&amp;color=E2604A" alt="Visitors" align="middle" />&nbsp;&nbsp;<img src="qq_binary.svg" width="120" alt="" align="middle" />
   <!-- 彩蛋：每列从上到下是一个 4 位二进制数（左侧的 8/4/2/1 是权重），10 列连起来就是一个 QQ 号，解出来欢迎来加我 :) -->
+</div>
+
+## 联系我 · Connect
+
+<div align="center">
+  <a href="https://github.com/1228chl"><img src="https://img.shields.io/badge/GitHub-1228chl-24292f?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=57606a" alt="GitHub" /></a>
+  <a href="https://1228chl.github.io"><img src="https://img.shields.io/badge/Blog-1228chl.github.io-E2604A?style=flat-square&amp;logo=hexo&amp;logoColor=white&amp;labelColor=57606a" alt="Blog" /></a>
+  <a href="mailto:haolei.cao@foxmail.com"><img src="https://img.shields.io/badge/Email-haolei.cao@foxmail.com-E2604A?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=57606a" alt="Email" /></a>
 </div>
